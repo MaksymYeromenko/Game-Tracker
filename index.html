@@ -33,6 +33,42 @@
         </div>
       </div>
     </div>
+    <div id="modal" class="modal-overlay">
+      <div class="modal-box">
+        <button id="closeBtn" class="modal-close">×</button>
+        <div class="addGameMenuContainer">
+          <div class="addGameHeaderContainer">
+            <h2 class="addGameHeader">Add Game</h2>
+          </div>
+          <div class="addGameFieldsContainer">
+            <div class="addGameImageContainer"><input type="file" /></div>
+            <div class="addGameFields">
+              <label for="gameTitle">e.g. Elden Ring</label>
+              <input type="text" name="gameTitle" class="addGameTitle" />
+              <label for="status">Status</label>
+              <select name="status">
+                <option value="playing">Playing</option>
+                <option value="completed">Completed</option>
+                <option value="wishlist">Wishlist</option>
+                <option value="dropped">Dropped</option>
+              </select>
+              <div class="platfromAndRatingContainer">
+                <label for="platform">platform</label>
+                <select name="platform">
+                  <option value="ps">PS</option>
+                  <option value="xbox">XBox</option>
+                  <option value="pc">Pc</option>
+                  <option value="nintendo">Nintendo</option>
+                </select>
+                <div>*****</div>
+              </div>
+              <label for="review">Write your thoughts about the game...</label>
+              <input type="text" name="review" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
     <script src="index.js"></script>
   </body>
 </html>

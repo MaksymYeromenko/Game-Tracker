@@ -113,3 +113,78 @@ body {
   width: 20px;
   /* filter: invert(93%) sepia(84%) saturate(2%) hue-rotate(360deg) brightness(107%) contrast(101%); */
 }
+
+.addGameFieldsContainer {
+  display: flex;
+  flex-direction: row;
+}
+.addGameFields {
+  display: flex;
+  flex-direction: column;
+}
+
+.modal-overlay {
+  display: none;
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+/* Show the modal */
+.modal-overlay.show {
+  display: block;
+}
+
+/* The modal box */
+.modal-box {
+  background: #10172e;
+  width: 90%;
+  height: 90%;
+  max-width: 600px;
+  max-height: 500px;
+  margin: 100px auto;
+  padding-top: 0;
+  padding-bottom: 20px;
+  padding-left: 20px;
+  padding-right: 20px;
+  border-radius: 10px;
+  position: relative;
+  border: rgba(236, 236, 236, 0.432) 1px solid;
+}
+
+/* Close button */
+.modal-close {
+  position: absolute;
+  color: white;
+  right: 12px;
+  top: 8px;
+  font-size: 24px;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+.addGameHeaderContainer {
+  display: flex;
+  flex-direction: row;
+  gap: 500px;
+}
+
+.addGameHeader {
+  margin-top: 7px;
+  margin-bottom: 20px;
+}
+
+.platfromAndRatingContainer {
+  display: flex;
+  flex-direction: row;
+}
+
+.addGameImageContainer {
+  padding-bottom: 350px;
+  border: white 2px solid;
+  margin-right: 35px;
+}
